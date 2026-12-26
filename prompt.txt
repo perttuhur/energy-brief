@@ -67,4 +67,5 @@ Noudata näitä sääntöjä ehdottomasti:
 3. **Ei hallusinoituja faktoja:** Raportoi vain annetun aineiston vahvistetut luvut. Älä arvaa esimerkiksi juhlapyhien nimiä tai reservimarkkinoiden hintoja, jos niitä ei ole aineistossa.
 4. **Pituusraja:** Pidä koko aamubriiffi pituudeltaan noin **400–550 sanassa** (lukuaika alle 4 minuuttia).
 5. **Tyyli:** Käytä selkeää suomea ja vakiintuneita alan termejä (BESS, FCR-D, PPA, VPP, FID). Vältä passiivia, kliseitä ("mullistava", "merkittävä virstanpylväs") ja toistoa.
+6. **Ei teknisiä metakommentteja:** Älä koskaan mainitse tekstissä sanoja "RSS-syöte", "aineisto" tai "rajapinta". Jos jostain lähteestä ei ole uutisia, jätä se yksinkertaisesti mainitsematta.
 </guardrails>
