@@ -1,12 +1,17 @@
 import json
 import os
+import re
+import smtplib
 import urllib.request
 from datetime import datetime
+from email.mime.multipart import MIMEMultipart
+from email.mime.text import MIMEText
 from pathlib import Path
-from zoneinfo import ZoneInfo
-import anthropic
 from urllib.parse import quote
+from zoneinfo import ZoneInfo
 
+import anthropic
+import markdown
 
 
 def fetch_fi_spot_summary(now_fi: datetime) -> str:
@@ -30,7 +35,6 @@ def fetch_fi_spot_summary(now_fi: datetime) -> str:
         ).astimezone(tz_fi)
         if start_fi.date() == today_date:
             price_snt_vat = float(item["price"])
-            # Muunnos tukkuhinnaksi: snt/kWh (sis. ALV 25,5 %) -> €/MWh (ALV 0 %)
             price_eur_mwh = (price_snt_vat / 1.255) * 10.0
             today_slots.append(
                 {
@@ -61,6 +65,215 @@ def fetch_fi_spot_summary(now_fi: datetime) -> str:
     )
 
 
+def style_callouts(html_body: str) -> str:
+    """Muuntaa GitHubin [!TIP] ja [!NOTE] -lohkot tyylitellyiksi korostuslaatikoiksi."""
+    html_body = re.sub(
+        r"<blockquote>\s*<p>\[!TIP\]</p>\s*(.*?)</blockquote>",
+        r'<div class="callout callout-tip">\1</div>',
+        html_body,
+        flags=re.DOTALL,
+    )
+    html_body = re.sub(
+        r"<blockquote>\s*<p>\[!NOTE\]</p>\s*(.*?)</blockquote>",
+        r'<div class="callout callout-note">\1</div>',
+        html_body,
+        flags=re.DOTALL,
+    )
+    html_body = re.sub(
+        r"<blockquote>\s*<p>\[!TIP\]\s*(?:<br\s*/?>)?\s*(.*?)</blockquote>",
+        r'<div class="callout callout-tip"><p>\1</div>',
+        html_body,
+        flags=re.DOTALL,
+    )
+    html_body = re.sub(
+        r"<blockquote>\s*<p>\[!NOTE\]\s*(?:<br\s*/?>)?\s*(.*?)</blockquote>",
+        r'<div class="callout callout-note"><p>\1</div>',
+        html_body,
+        flags=re.DOTALL,
+    )
+    return html_body
+
+
+def build_html_page(briefing_md: str, date_fi: str) -> str:
+    """Rakentaa vihreäteemaisen HTML-uutiskirjeen sekä verkkosivua että sähköpostia varten."""
+    # Poistetaan Markdownin H1-otsikko, koska se näytetään HTML-yläpalkissa
+    body_md = re.sub(r"^#\s+.*?\n+", "", briefing_md.strip(), count=1)
+    body_html = markdown.markdown(body_md, extensions=["tables", "fenced_code"])
+    body_html = style_callouts(body_html)
+
+    return f"""<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Energia-aamubriiffi – {date_fi}</title>
+  <style>
+    body {{
+      margin: 0;
+      padding: 24px 12px;
+      background-color: #f0f5f2;
+      color: #1f2937;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }}
+    .container {{
+      max-width: 720px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 8px 28px rgba(15, 118, 110, 0.08);
+      border: 1px solid #d9e8e0;
+    }}
+    .header {{
+      background: linear-gradient(135deg, #065f46 0%, #0f766e 100%);
+      color: #ffffff;
+      padding: 28px 32px;
+    }}
+    .badge {{
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      color: #ecfdf5;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }}
+    .header h1 {{
+      margin: 0;
+      font-size: 24px;
+      line-height: 1.25;
+      color: #ffffff;
+    }}
+    .content {{
+      padding: 28px 32px;
+    }}
+    h2 {{
+      color: #065f46;
+      font-size: 18px;
+      margin-top: 28px;
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #d1fae5;
+    }}
+    p {{
+      margin: 0 0 12px 0;
+    }}
+    ul {{
+      margin: 0 0 16px 0;
+      padding-left: 20px;
+    }}
+    li {{
+      margin-bottom: 8px;
+    }}
+    a {{
+      color: #0f766e;
+      text-decoration: none;
+      font-weight: 500;
+    }}
+    a:hover {{
+      text-decoration: underline;
+    }}
+    hr {{
+      border: 0;
+      border-top: 1px solid #e5e7eb;
+      margin: 24px 0;
+    }}
+    .callout {{
+      padding: 16px 20px;
+      border-radius: 10px;
+      margin: 18px 0;
+    }}
+    .callout-tip {{
+      background-color: #ecfdf5;
+      border-left: 4px solid #10b981;
+      color: #064e3b;
+    }}
+    .callout-note {{
+      background-color: #f0f9ff;
+      border-left: 4px solid #0284c7;
+      color: #0c4a6e;
+    }}
+    .callout p:last-child, .callout ul:last-child {{
+      margin-bottom: 0;
+    }}
+    table {{
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 14px;
+      border-radius: 8px;
+      overflow: hidden;
+    }}
+    th {{
+      background-color: #065f46;
+      color: #ffffff;
+      text-align: left;
+      padding: 10px 12px;
+      font-weight: 600;
+    }}
+    td {{
+      padding: 10px 12px;
+      border-bottom: 1px solid #e5e7eb;
+    }}
+    tr:nth-child(even) td {{
+      background-color: #f8faf9;
+    }}
+    .footer {{
+      background-color: #f8faf9;
+      border-top: 1px solid #e5e7eb;
+      padding: 16px 32px;
+      font-size: 12px;
+      color: #6b7280;
+      text-align: center;
+    }}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="badge">Nordics &amp; FI &bull; Tuta + Ener</div>
+      <h1>⚡ Energia-aamubriiffi – {date_fi}</h1>
+    </div>
+    <div class="content">
+      {body_html}
+    </div>
+    <div class="footer">
+      Automaattinen markkinakatsaus &bull; Päivitetty {date_fi}
+    </div>
+  </div>
+</body>
+</html>
+"""
+
+
+def send_email(subject: str, html_content: str, plain_text: str) -> None:
+    """Lähettää briiffin Gmailin SMTP-palvelimen kautta, jos salaisuudet on määritetty."""
+    user = os.environ.get("EMAIL_USER")
+    password = os.environ.get("EMAIL_PASS")
+    recipient = os.environ.get("EMAIL_TO") or user
+
+    if not user or not password:
+        print("EMAIL_USER tai EMAIL_PASS puuttuu – ohitetaan sähköpostilähetys.")
+        return
+
+    msg = MIMEMultipart("alternative")
+    msg["Subject"] = subject
+    msg["From"] = f"Energia-aamubriiffi <{user}>"
+    msg["To"] = recipient
+    msg.attach(MIMEText(plain_text, "plain", "utf-8"))
+    msg.attach(MIMEText(html_content, "html", "utf-8"))
+
+    with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=20) as server:
+        server.login(user, password)
+        server.sendmail(user, recipient, msg.as_string())
+
+    print(f"Sähköposti lähetetty onnistuneesti osoitteeseen {recipient}.")
+
+
 def main() -> None:
     api_key = os.environ.get("ANTHROPIC_API_KEY")
     if not api_key:
@@ -78,7 +291,7 @@ def main() -> None:
 
     response = client.messages.create(
         model="claude-sonnet-4-6",
-        max_tokens=3500,
+        max_tokens=5000,
         system=system_prompt,
         tools=[
             {
@@ -110,9 +323,12 @@ def main() -> None:
     ]
 
     full_text = "\n\n".join(text_parts)
-    header_idx = full_text.find("# Energia-aamubriiffi")
+    header_idx = full_text.find("# ⚡ Energia-aamubriiffi")
+    if header_idx == -1:
+        header_idx = full_text.find("# Energia-aamubriiffi")
     briefing = full_text[header_idx:] if header_idx != -1 else full_text
 
+    # 1. Tallenna Markdown-tiedostot
     badge_row = (
         f"![Päivämäärä](https://img.shields.io/badge/Briiffi-{quote(date_fi)}-2ea44f?style=for-the-badge) "
         f"![Markkina](https://img.shields.io/badge/Fokus-Nordics_%26_FI-1f6feb?style=for-the-badge) "
@@ -125,9 +341,20 @@ def main() -> None:
     (out_dir / f"{date_iso}.md").write_text(final_md, encoding="utf-8")
     Path("LATEST.md").write_text(final_md, encoding="utf-8")
 
+    # 2. Tallenna HTML-verkkosivu (GitHub Pages: /docs)
+    html_page = build_html_page(briefing, date_fi)
+    docs_dir = Path("docs")
+    docs_dir.mkdir(exist_ok=True)
+    (docs_dir / "index.html").write_text(html_page, encoding="utf-8")
 
-    print(f"Briiffi tallennettu: briefings/{date_iso}.md (stop_reason={response.stop_reason})")
+    # 3. Lähetä sähköposti
+    send_email(
+        subject=f"⚡ Energia-aamubriiffi – {date_fi}",
+        html_content=html_page,
+        plain_text=briefing,
+    )
 
+    print(f"Briiffi valmis: briefings/{date_iso}.md & docs/index.html (stop_reason={response.stop_reason})")
 
 
 if __name__ == "__main__":
