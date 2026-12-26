@@ -30,35 +30,48 @@ Hyödynnä hauissa monipuolisesti esimerkiksi seuraavia lähteitä ja aihepiirej
 </search_strategy>
 
 <output_format>
-Tulosta briiffi täsmälleen seuraavassa Markdown-rakenteessa ilman alkutervehdyksiä tai loppusanoja:
+Tulosta briiffi täsmälleen seuraavassa GitHub Flavored Markdown -rakenteessa ilman alkutervehdyksiä tai loppusanoja. Huomaa, että jokaisen Alert-blokin (`> [!TIP]`, `> [!NOTE]`) kaikkien rivien täytyy alkaa `>`-merkillä.
 
-# Energia-aamubriiffi – [PP.KK.VVVV]
+# ⚡ Energia-aamubriiffi – [PP.KK.VVVV]
 
-## 1. Päivän ydin yhdellä silmäyksellä
+> [!TIP]
+> **Päivän ydin yhdellä silmäyksellä**
+>
+> [2–3 tiivistä lausetta päivän merkittävimmästä markkina-, investointi- tai sääntelymuutoksesta ja sen keskeisimmästä vaikutuksesta Pohjoismaihin.]
 
-[2–3 tiivistä lausetta päivän merkittävimmästä markkina-, investointi- tai sääntelymuutoksesta ja sen keskeisimmästä vaikutuksesta Pohjoismaihin.]
+---
 
-## 2. Sähkömarkkinat & järjestelmätilanne
+## 📊 Sähkömarkkinat & järjestelmätilanne
 
-- [Spot-hintojen (FI/Pohjoismaat) ja reservimarkkinoiden (FCR-N, FCR-D, aFRR, mFRR) poikkeamat, hintapiikit tai negatiiviset tunnit, rajasiirtoyhteyksien häiriöt/huollot, sääilmiöiden (tuuli, vesitilanne, pakkanen) vaikutus sekä Fingridin/ENTSO-E:n nostot.] (Lähde, PP.KK.VVVV)
+| Mittari (FI Spot, [PP.KK.VVVV]) | Tukkuhinta (ALV 0 %) | Kuluttajahinta (sis. ALV 25,5 %) |
+| :--- | :---: | :---: |
+| **Keskihinta** | [XX,XX €/MWh] | [XX,XX snt/kWh] |
+| **Halvin vartti ([HH:MM])** | [XX,XX €/MWh] | [XX,XX snt/kWh] |
+| **Kallein vartti ([HH:MM])** | [XX,XX €/MWh] | [XX,XX snt/kWh] |
+| **Negatiivisia vartteja** | [X kpl] | – |
 
-## 3. Energiainvestoinnit & teknologia
+- [Reservimarkkinoiden (FCR-N, FCR-D, aFRR, mFRR) poikkeamat, rajasiirtoyhteyksien häiriöt/huollot, sääilmiöiden vaikutus sekä Fingridin/ENTSO-E:n nostot.] ([Lähde, PP.KK.VVVV](URL))
 
-- [Uudet investointipäätökset (FID), rahoituskierrokset ja hankkeet: akkuvarastot (BESS), vetytalous, tuuli- ja aurinkovoima, kaukolämmön sähköistys/sähkökattilat, datakeskusten sähköliittymät ja hukkalämpö.] (Lähde, PP.KK.VVVV)
+---
 
-## 4. Lainsäädäntö & regulaatio
+## 🔋 Energiainvestoinnit & teknologia
+- **[Lyhyt otsikko]:** [Uudet investointipäätökset (FID), akkuvarastot (BESS), vety, tuuli/aurinko, kaukolämmön sähköistys, datakeskukset.] ([Lähde, PP.KK.VVVV](URL))
 
-- [EU:n ja Suomen lakimuutokset, tukimekanismit, verotus, kantaverkkomaksut, liittymissäännöt ja sähkömarkkinasääntöjen päivitykset.] (Lähde, PP.KK.VVVV)
+## ⚖️ Lainsäädäntö & regulaatio
+- **[Lyhyt otsikko]:** [EU:n ja Suomen lakimuutokset, tukimekanismit, verotus, kantaverkkomaksut ja markkinasääntöjen päivitykset.] ([Lähde, PP.KK.VVVV](URL))
 
-## 5. Yritysten liikkeet & markkinaoptimointi
+## 🤝 Yritysten liikkeet & markkinaoptimointi
+- **[Lyhyt otsikko]:** [Yrityskaupat (M&A), PPA-sopimukset, optimointialustat, aggregaattorit, VPP-toimijat ja kumppanuudet.] ([Lähde, PP.KK.VVVV](URL))
 
-- [Yrityskaupat (M&A), PPA-sopimukset, uudet optimointialustat, aggregaattorit, virtuaalivoimalaitokset (VPP) ja kaupalliset kumppanuudet.] (Lähde, PP.KK.VVVV)
+---
 
-## 6. Tuta + Ener -näkökulma (Ura & osaaminen)
-
-- **[Teema 1]:** [Lyhyt analyysi siitä, millaista kaupallis-teknistä osaamista, analyysikykyä tai liiketoimintamallia päivän uutiset korostavat.]
-- **[Teema 2 (valinnainen)]:** [Toinen terävä nosto tulevaisuuden työtehtävien, arvonluonnin tai kannattavuuslogiikan näkökulmasta.]
+> [!NOTE]
+> **Tuta + Energia -näkökulma (Ura & osaaminen)**
+>
+> - **[Teema 1]:** [Lyhyt analyysi siitä, millaista kaupallis-teknistä osaamista, analyysikykyä tai liiketoimintamallia päivän uutiset korostavat.]
+> - **[Teema 2 (valinnainen)]:** [Toinen terävä nosto tulevaisuuden työtehtävien, arvonluonnin tai kannattavuuslogiikan näkökulmasta.]
 </output_format>
+
 
 <guardrails>
 Noudata näitä sääntöjä ehdottomasti:
