@@ -35,9 +35,12 @@ def get_rss_feeds() -> list[tuple[str, str]]:
     return [
         (
             "Fingrid (virallinen RSS)",
-            "https://www.fingrid.fi/api/rss/news?language=fi","Viranomaiset & kantaverkko (FI)",
+            "https://www.fingrid.fi/api/rss/news?language=fi",
+        ),
+        (
+            "Viranomaiset & kantaverkko (FI)",
             google_news_rss(
-                "site:energiavirasto.fi OR site:tem.fi OR site:gasgrid.fi when:3d",
+                "site:energiavirasto.fi OR site:tem.fi OR site:gasgrid.fi OR site:fingrid.fi/ajankohtaista when:3d",
                 lang="fi",
             ),
         ),
@@ -74,6 +77,7 @@ def get_rss_feeds() -> list[tuple[str, str]]:
             "https://www.energy-storage.news/feed/",
         ),
     ]
+
 
 
 def clean_html(raw: str, max_len: int = 240) -> str:
