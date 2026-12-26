@@ -5,7 +5,7 @@
 > [!TIP]
 > **Päivän ydin yhdellä silmäyksellä**
 >
-> Joulupäivän hiljaisessa markkinassa FI-spot jäi hyvin matalalle (16,39 €/MWh), eikä negatiivisia tunteja nähty lainkaan. Fingrid julkaisi kantaverkkopalvelumaksut vuodelle 2027 ja päivitti sähkön tuotanto- ja kulutuskehitysnäkymänsä Q3/2026-katsauksessa – molemmat ohjaavat välittömästi suomalaisten toimijoiden kustannus- ja investointilaskelmia.
+> Joulupäivän jälkeinen hiljaisuus näkyy sekä markkinoilla että uutisvirrassa: FI spot pysyi matalana koko päivän ilman negatiivisia vartteja, ja hintaväli jäi poikkeuksellisen kapeaksi. Kotimaisista uutisista erottuu Imatran datakeskushanke, joka kasvattaa teollisuuden sähkökuormaa Etelä-Karjalassa. EU:n vety-sääntöjen helpotus voi alentaa suomalaisten vetyprojektien vaatimustenmukaisuuskustannuksia.
 
 ---
 
@@ -18,36 +18,27 @@
 | **Kallein vartti (15:45)** | 22,00 €/MWh | 2,76 snt/kWh |
 | **Negatiivisia vartteja** | 0 kpl | – |
 
-- Hintaprofiili on tyypillinen pyhäpäivän rakenne: matala perustaso, kapea hintaväli (vain ~17 €/MWh peak-off-peak-ero) ja yöllinen minimi yhdistyvät alhaiseen teollisuuskuormaan ja runsaaseen tuotantoon. Reservimarkkinoiden tai rajasiirtoyhteyksien poikkeamista ei ole todettu tänään tarjolla olevassa aineistossa. ([porssisahko.net, 26.12.2026](https://porssisahko.net/api))
+- Hintaprofiili on tyypillinen pyhäpäivälle: matala teollisuus- ja kauppakuorma pitää keskihinnan alle 20 €/MWh, eikä ylikapasiteetti riitä painamaan hintaa negatiiviseksi. Kapea vaihteluväli (4,90–22,00 €/MWh) tarkoittaa, että joustolla ja akuilla saavutettava arbitraasituotto jää tänään vaatimattomaksi. Fingridin RSS-syötteen otsikko ei sisällä sisällöllistä tiedotetta, joten erillisiä kantaverkkohäiriöitä tai reservimarkkinapoikkeamia ei ole raportoitu. ([Fingrid, 26.12.2026](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS0xNd1c5aFJPMVBNSXVzOXg3cExLTHN3N01uekFtXzNtQXRsTmRqdGEzZEdvQjd4RUVWRlk2d3ZGclFFMm1DMnNmZ3IxYmhsVlRid0RCZFpXNTNlWlZGTkZQWXpqa3h1OVVha25CQVRucFdYVXpVV014ZzczOVp4YlhOSDBrUDV2eUFxYmRkaGp4eDNFZW5OU0JqUU1yaGlWbHdLbXl1c0dzZm5JQW1qSkx4bXZ5ZmdYVjdXYXVINFhrdw))
 
 ---
 
 ## 🔋 Energiainvestoinnit & teknologia
 
-- **Imatran datakeskus – rakentaminen alkaa syksyllä 2026:** 45 000 m²:n datakeskushanke Imatralle etenee rakennusvaiheeseen. Varavoima tuotetaan kaasulla, mikä kuvastaa, että suurten kuormien sähkönsyötön varmistus nojaa edelleen fossiiliseen joustoon uusiutuvan kapasiteetin kypsymistä odoteltaessa. Datakeskusten kasvava kysyntä muodostaa pitkässä juoksussa merkittävän joustopotentiaalin demand response -markkinoille. ([Etelä-Saimaa, 25.12.2026](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kaUE2SXFUaFJfMUpKZ2g4dG9XOVZSTXRtRXVkWnMzYmoxVUlybHFxNkpzN2NqdFVXcnVCWi15RlBrN2xhdVlEQ3NGTUF2WVNuTHJUS1hn))
-
-- **Heikinnevan tuulivoimahanke – YVA ehdotusvaiheeseen:** Kankaanpään seudulla sijaitseva Heikinnevan hanke on edennyt ympäristövaikutusten arviointimenettelyn ehdotusvaiheeseen. Prosessivaihe kertoo, että hanke on vielä useita vuosia FID:stä, mutta kuvaa Länsi-Suomen tuulivoimapipelinessa edelleen etenevää kehitysaaltoa. ([Kankaanpään Seutu, 25.12.2026](https://news.google.com/rss/articles/CBMib0FVX3lxTE9DY2xqUzJVRVNOcUlTR2g3TmlJQVRYS2lEZTRBQXpGaXdLYUpqUzJOUUhsckF5YXNvcjQ5ZWpncWhOWGlyUUprRXNaUW1IeDZHbWJPM3ZJbENQZG5YSERGelFnZ1k1UG1Wc0sxaVMzSQ))
-
----
+- **Imatran datakeskus käynnistyy syksyllä:** 45 000 m²:n datakeskushanke Imatralla etenee rakennusvaiheeseen syksyllä 2027. Varavoima tuotetaan kaasulla, mikä tarkoittaa merkittävää uutta sähkökuormaa Etelä-Karjalan verkkoalueelle ja kasvattaa alueen tehontarpeen hallintavaatimuksia. ([Etelä-Saimaa, 25.12.2026](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kaUE2SXFUaFJfMUpKZ2g4dG9XOVZSTXRtRXVkWnMzYmoxVUlybHFxNkpzN2NqdFVXcnVCWi15RlBrN2xhdVlEQ3NGTUF2WVNuTHJUS1hn))
+- **Heikinnevan tuulivoimahanke ehdotusvaiheeseen:** Kankaanpäässä sijaitseva Heikinnevan hanke on hiottu YVA-ehdotusvaiheeseen, mikä vie sen askeleen lähemmäs lupaprosessia ja mahdollista FID:tä. ([Kankaanpään Seutu, 25.12.2026](https://news.google.com/rss/articles/CBMib0FVX3lxTE9DY2xqUzJVRVNOcUlTR2g3TmlJQVRYS2lEZTRBQXpGaXdLYUpqUzJOUUhsckF5YXNvcjQ5ZWpncWhOWGlyUUprRXNaUW1IeDZHbWJPM3ZJbENQZG5YSERGelFnZ1k1UG1Wc0sxaVMzSQ))
 
 ## ⚖️ Lainsäädäntö & regulaatio
 
-- **Fingrid – kantaverkkopalvelumaksut 2027:** Fingrid on julkaissut vuoden 2027 kantaverkkopalvelumaksut. Siirtomaksutaso vaikuttaa suoraan kaikkien suurkuluttajien, akkuvarastojen ja VPP-aggregaattoreiden kannattavuuslaskelmiin. Tarkat maksutasot ja muutoksen suunta vahvistetusta tiedotteesta. ([Fingrid, 26.12.2026](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPc3pRa05XS0JBMV9IdURUSVdJSm1Qdnhhc3RqZS1LLUxLQUFHVGstUHAzNFJ2TExOZ19fNUpKZHhibWV3ekl6S09ibjVMVGE2OFN4clpkVlYzcllUTVBpTDRLU25pdEpzRTd4ZzlxQmdxVXY1Mm95aDVHX1d1cnR6ellBNzlvSUppcmRtbHhDWnBBNE1aVTNUT3djS0Q0R0NXemtReVlVQ1R4YkMtTWJpcFo3TzU2QVo4eEdHaEgyek1NTzlPaHdHdjNwUkxsa2lLMkhqRGhYeW84QQ))
-
-- **Fingrid – sähkön tuotannon ja kulutuksen kehitysnäkymät Q3/2026:** Kantaverkkoyhtiön kvartaalikatsaus päivittää kapasiteetti- ja kysyntäennusteet. Nämä näkymät ovat keskeinen syöte investointipäätöksiin tuotannossa, varastoinnissa ja verkossa. ([Fingrid, 26.12.2026](https://news.google.com/rss/articles/CBMihAJBVV95cUxPSERMM1pyVGVGdVI1STE1Yi1CbWdZcXljVGJUT09jaHRPNmNScGw1el9TV1BLVFpxMUFubUpjN2szd0NFbXJrY05TYXpUcGd1bDF4b1FmVkNNdElGNDk3cTFzR21vei1BZnFOQUJFQXlxSzc3dHV6RnJwVnVRU0hjbmZVNEZheGtKTnRpOHMycDUtWWtPM1ZGeHp6V0RCM2lzZWU3ZVZTaXZvM0ZyMGQ5LXFCRXJFbkpqY2RnMEg2SlRwaWViQ25Ld3dvU3Zja1NsRjZuR0tUbWJsX1RZU0ZKU0YtQWpZNF9TTnNJZFptYUlLdGNaSUxDRjFoVnU3WkJDb25iYQ))
-
-- **Harjulinjan jatko (Kauppila–Koria):** Fingrid edistää Harjulinjan kantaverkkoyhteyttä Kauppilan ja Korian välillä. Siirtokapasiteetin lisääminen Etelä-Suomessa on kriittistä kasvavan kuorman (datakeskukset, teollisuus) ja lisääntyvän uusiutuvan tuotannon integroimiseksi verkkoon. ([Fingrid, 26.12.2026](https://news.google.com/rss/articles/CBMilAFBVV95cUxOSExVOG00cUJxVjBaTi14TlBEbDhOMnVwVXhLdDZEWjFrOW83QnpIeUFYdzlLOVNuelBfZ3ZPWHNsRGtRTkZIUDM4UzRaVGZwazZqSlBqdlFjLWIxYjN0TjVfcjJPOWMxWTVYeGVyY09DQ0czeW1oams5U1g3RE1tX1NmUGVsTTFpNjIxb1d3dVh4UVNO))
-
----
+- **EU helpottaa uusiutuvan vedyn sääntöjä:** Euroopan komissio löysää uusiutuvan vedyn vaatimustenmukaisuusehtoja ja pidentää määräaikoja tarkistetussa asetuksessa. Muutos alentaa kynnystä suomalaisille ja pohjoismaisille vetyprojekteille, joilla on ollut vaikeuksia täyttää alkuperäiset tiukat additionaliteetti- ja ajallisen korrelaation vaatimukset. ([Indian Chemical News, 24.12.2026](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPblNibG1UTHh6WHU4aFJXQzdRUWpYdFU0OXVQaWVaT1NHcHJrZnZUcDBnZTFock0yNXdLanJTREI2M1ZLVnd5VXdUYWhUZUJCdnFyUXJBSWRIR2ZNbEtQRmstR1BaWjBaUFNLeXdvMFdzTVprX0xvdko4RkVlTGRsZ212SXdqNl9WZzJJTXc3RmhFcFBoX2JZVXVJSWNacHJGMTNGVTBnSXJSaDZqOGlNY1ZQbFJVQTgtdVNZRnZpendZWVdWZHZqZVY3al9jalFXa1oxa2ItQ1U0aFJlUFhCUHZzSjR1WWPSAe4BQVVfeXFMUGhfR3hDalJDZWVHNVdvTUstWUNVR2FSSnR6VEJubVRTcWxkZmdhUmNBMjh1R2RydEh0VTlDb3ZJZXVRcTVGLVpVVnBIUTlIZ0tVZ0dhNm56SERILTRGQ2IyRFZWTk5RTlZMcHExRHphdk1qUWFhM2VPQ2N6NUgtN2puTEJQVjkzMlJOeFJIY0VCWVdwNTUwWW44M3otQTVXRDN6a3pXRHEyZHM1LWZWbFNLdlc4T3M2d2lTQ1RocnB2a2RMOWtTVTFTTUlXSVU5Qk9mQWJ2S3F3Z1NublM4R3FDWHcwZHFuSzVPbUhpdw))
 
 ## 🤝 Yritysten liikkeet & markkinaoptimointi
 
-*Ei merkittäviä uutisia tänään.*
+- **Toyota ja Daimler Truck saavat EU-hyväksynnän Cellcentriciin:** Euroopan komissio hyväksyi Toyotan yhteisen määräysvallan Cellcentricissä, Daimler Truckin vetykäyttöisten polttokennojen yhteisyrityksessä. Järjestely vahvistaa raskaanliikenteen vetypolttokennoteknologian kehitystä Euroopassa, mikä vaikuttaa myös Pohjoismaiden raskaan liikenteen sähköistyspolkuun. ([AD HOC NEWS, 26.12.2026](https://news.google.com/rss/articles/CBMivwFBVV95cUxNM2R2LTcxdXlCd0tQc0xRVk56OUVPbWdFOWdsTnBZMVROLXRuRG9GMlJ5WGFMOUVJQ0VFaHUtNFJpelFKaWZUdUFQVDhfMEI2cFRrT3ZhaTdWX0dSTm1FamM3d2JxbTdkZ0hPQnFPNVUtdGdRN0Rka1NVeEx5VXJoWmxPQ3BGNTcyemhoSmNJbFluaGVxU1V3OFVlZVZtcFZQbllWdEN6WVE3SzVtbUdVWk9GVzBHVkx2XzA1OFhvZw))
 
 ---
 
 > [!NOTE]
-> **Tuta + Energia -näkökulma (Ura & osaaminen)**
+> **Kaupallis-tekninen & strateginen näkökulma**
 >
-> - **Kantaverkkomaksujen hinnoittelulogiikka:** Fingridin vuoden 2027 maksujen julkaisu muistuttaa, että verkkomaksurakenne on yksi vähiten näkyvistä mutta eniten kannattavuuteen vaikuttavista muuttujista akkuvarastojen, demand response -aggregaattoreiden ja teollisuuden joustoliiketoiminnan laskelmissa. Kyky mallintaa, miten siirtomaksun muutos siirtää optimaalisinta latauspistettä tai muuttaa aFRR-tarjouksen marginaalia, on konkreettinen kaupallistekniikan taito.
-> - **Datakeskukset jouston lähteenä:** Imatran hankkeen kaasupohjainen varavoima on toistaiseksi markkinalogiikan valinta – keskeytymätön syöttö on priorisoitu yli jouston. Strategisesti kiinnostava kysymys on, milloin datakeskusten kuormanjousto (esim. kylmälaitteiden lämpömassan hyödyntäminen) alkaa näkyä mFRR- tai kapasiteettimarkkinoilla, ja kuka aggregoi sen.
+> - **Datakeskukset ja verkon kapasiteettihallinta:** Imatran 45 000 m²:n hanke on esimerkki datakeskusbuumin paikallisista verkkovaikutuksista – suuri jatkuva peruskuorma, joka ei jousta markkinahinnan mukaan. Verkkoyhtiölle tämä tarkoittaa siirtymää reaktiivisesta kapasiteetinvarauksen hallinnasta ennakoivaan, ja operaattorille kaasupohjainen varavoima on sääntelyriski päästöhintojen noustessa.
+> - **EU:n vety-sääntöjen helpotus ja Pohjoismaat:** Tiukentuneet additionaliteetti- ja ajallisen korrelaation vaatimukset ovat jarruttaneet erityisesti pohjoismaisia hankkeita, joissa vihreä sähkö on halpaa mutta sertifiointibyrokratia kallista. Määräaikapidennysten myötä hankkeiden rahoituskelpoinen pipeline kasvaa – ja kilpailu elektrolyyserihankintasopimusmarkkinoilla kiihtyy vuonna 2027.
