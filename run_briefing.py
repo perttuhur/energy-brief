@@ -21,7 +21,7 @@ def main() -> None:
 
     # Tarkista tarvittaessa ajantasaisin Sonnet-mallin ID Anthropic Consolesta
     response = client.messages.create(
-        model="claude-sonnet-4-5",
+        model="claude-sonnet-4-6",
         max_tokens=3000,
         system=system_prompt,
         tools=[
