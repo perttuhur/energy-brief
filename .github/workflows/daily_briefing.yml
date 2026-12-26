@@ -1,9 +1,9 @@
 name: Daily Energy Briefing
 
 on:
-  schedule:
+  #schedule:
     # Joka päivä klo 05:00 UTC (07:00 EET / 08:00 EEST)
-    - cron: "0 5 * * *"
+    #- cron: "0 5 * * *"
   workflow_dispatch: # Mahdollistaa manuaalisen testiajon napin painalluksella
 
 permissions:
