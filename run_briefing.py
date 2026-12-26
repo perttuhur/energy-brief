@@ -34,9 +34,10 @@ def get_rss_feeds() -> list[tuple[str, str]]:
     """Lista kaikista seurattavista RSS-syötteistä."""
     return [
         (
-            "Viranomaiset & kantaverkko (FI)",
+            "Fingrid (virallinen RSS)",
+            "https://www.fingrid.fi/api/rss/news?language=fi","Viranomaiset & kantaverkko (FI)",
             google_news_rss(
-                "site:fingrid.fi OR site:energiavirasto.fi OR site:tem.fi OR site:gasgrid.fi when:3d",
+                "site:energiavirasto.fi OR site:tem.fi OR site:gasgrid.fi when:3d",
                 lang="fi",
             ),
         ),
