@@ -524,7 +524,7 @@ def main() -> None:
     badge_row = (
         f"![Päivämäärä](https://img.shields.io/badge/Briiffi-{quote(date_fi)}-2ea44f?style=for-the-badge) "
         f"![Markkina](https://img.shields.io/badge/Fokus-Nordics_%26_FI-1f6feb?style=for-the-badge) "
-        f"![Sektori](https://img.shields.io/badge/Tuta_%2B_Ener-Energiamurros-2ea44f?style=for-the-badge)\n\n"
+        f"![Sektori](https://img.shields.io/badge/Energy-Market_brief-2ea44f?style=for-the-badge)\n\n"
     )
     final_md = badge_row + briefing + "\n"
 
