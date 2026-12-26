@@ -427,7 +427,7 @@ def build_html_page(briefing_md: str, date_fi: str) -> str:
 <body>
   <div class="container">
     <div class="header">
-      <div class="badge">Nordics &amp; FI &bull; Tuta + Ener</div>
+      <div class="badge">Nordics &amp; FI &bull; Energy Market Brief</div>
       <h1>⚡ Energia-aamubriiffi – {date_fi}</h1>
     </div>
     <div class="content">
