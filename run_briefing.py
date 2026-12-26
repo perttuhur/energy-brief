@@ -5,6 +5,8 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 import anthropic
+from urllib.parse import quote
+
 
 
 def fetch_fi_spot_summary(now_fi: datetime) -> str:
@@ -111,10 +113,18 @@ def main() -> None:
     header_idx = full_text.find("# Energia-aamubriiffi")
     briefing = full_text[header_idx:] if header_idx != -1 else full_text
 
+    badge_row = (
+        f"![Päivämäärä](https://img.shields.io/badge/Briiffi-{quote(date_fi)}-2ea44f?style=for-the-badge) "
+        f"![Markkina](https://img.shields.io/badge/Fokus-Nordics_%26_FI-1f6feb?style=for-the-badge) "
+        f"![Sektori](https://img.shields.io/badge/Tuta_%2B_Ener-Energiamurros-2ea44f?style=for-the-badge)\n\n"
+    )
+    final_md = badge_row + briefing + "\n"
+
     out_dir = Path("briefings")
     out_dir.mkdir(exist_ok=True)
-    (out_dir / f"{date_iso}.md").write_text(briefing + "\n", encoding="utf-8")
-    Path("LATEST.md").write_text(briefing + "\n", encoding="utf-8")
+    (out_dir / f"{date_iso}.md").write_text(final_md, encoding="utf-8")
+    Path("LATEST.md").write_text(final_md, encoding="utf-8")
+
 
     print(f"Briiffi tallennettu: briefings/{date_iso}.md (stop_reason={response.stop_reason})")
 
