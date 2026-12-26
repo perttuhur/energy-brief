@@ -1,23 +1,211 @@
+import html
 import json
 import os
 import re
 import smtplib
 import urllib.request
-from datetime import datetime
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
+from email.utils import parsedate_to_datetime
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, quote_plus
 from zoneinfo import ZoneInfo
 
 import anthropic
 import markdown
 
+# Kuinka monta tuntia taaksepäin uutisia haetaan (maanantaisin automaattisesti 72 h)
+DEFAULT_LOOKBACK_HOURS = 48
+MAX_ITEMS_PER_FEED = 8
+MAX_TOTAL_ITEMS = 40
+
+
+def google_news_rss(query: str, lang: str = "fi") -> str:
+    """Rakentaa Google News RSS -hakulinkin suomeksi tai englanniksi."""
+    encoded = quote_plus(query)
+    if lang == "fi":
+        return f"https://news.google.com/rss/search?q={encoded}&hl=fi&gl=FI&ceid=FI:fi"
+    return f"https://news.google.com/rss/search?q={encoded}&hl=en&gl=US&ceid=US:en"
+
+
+def get_rss_feeds() -> list[tuple[str, str]]:
+    """Lista kaikista seurattavista RSS-syötteistä."""
+    return [
+        (
+            "Viranomaiset & kantaverkko (FI)",
+            google_news_rss(
+                "site:fingrid.fi OR site:energiavirasto.fi OR site:tem.fi OR site:gasgrid.fi when:3d",
+                lang="fi",
+            ),
+        ),
+        (
+            "Sähkömarkkinat & investoinnit (FI)",
+            google_news_rss(
+                "(sähkömarkkina OR reservimarkkina OR akkuvarasto OR sähkökattila OR datakeskus OR tuulivoima OR vetytalous OR kantaverkko OR pörssisähkö) when:2d",
+                lang="fi",
+            ),
+        ),
+        (
+            "Yhtiöt & markkinaoptimointi (FI/Nordics)",
+            google_news_rss(
+                '(Fortum OR Helen OR Kemijoki OR "Merus Power" OR Cactos OR "Capalo AI" OR Vattenfall OR Statkraft OR Sympower OR Fingrid OR Energiavirasto) (energia OR sähkö OR akku OR investointi OR PPA OR reservi) when:2d',
+                lang="fi",
+            ),
+        ),
+        (
+            "Pohjoismaat & sähköverkot (EN)",
+            google_news_rss(
+                '("Nord Pool" OR "Fingrid" OR "Svenska kraftnät" OR "Statnett" OR "Nordic power" OR ("BESS" AND (Finland OR Sweden OR Norway))) when:2d',
+                lang="en",
+            ),
+        ),
+        (
+            "EU-regulaatio & markkinasäännöt (EN)",
+            google_news_rss(
+                '("ENTSO-E" OR "ACER" OR "European Commission") ("electricity market" OR "energy storage" OR "balancing" OR "power grid" OR "hydrogen") when:2d',
+                lang="en",
+            ),
+        ),
+        (
+            "Energy-Storage.News",
+            "https://www.energy-storage.news/feed/",
+        ),
+    ]
+
+
+def clean_html(raw: str, max_len: int = 240) -> str:
+    """Poistaa HTML-tagit ja lyhentää tiivistelmän tokenien säästämiseksi."""
+    text = html.unescape(raw or "")
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = re.sub(r"\s+", " ", text).strip()
+    if len(text) > max_len:
+        text = text[: max_len - 1].rstrip() + "…"
+    return text
+
+
+def parse_date(date_str: str | None) -> datetime | None:
+    """Jäsentää RSS (RFC 2822) ja Atom (ISO 8601) -aikaleimat UTC-aikaan."""
+    if not date_str:
+        return None
+    date_str = date_str.strip()
+    try:
+        dt = parsedate_to_datetime(date_str)
+        return dt.astimezone(timezone.utc) if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
+    except Exception:
+        pass
+    try:
+        dt = datetime.fromisoformat(date_str.replace("Z", "+00:00"))
+        return dt.astimezone(timezone.utc) if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
+    except Exception:
+        return None
+
+
+def fetch_rss_news(now_fi: datetime) -> str:
+    """Hakee ja suodattaa tuoreimmat uutiset kaikista RSS-syötteistä."""
+    lookback_hours = 72 if now_fi.weekday() == 0 else DEFAULT_LOOKBACK_HOURS
+    cutoff_utc = now_fi.astimezone(timezone.utc) - timedelta(hours=lookback_hours)
+    tz_fi = ZoneInfo("Europe/Helsinki")
+
+    items = []
+    seen_keys = set()
+
+    for category, feed_url in get_rss_feeds():
+        try:
+            req = urllib.request.Request(
+                feed_url,
+                headers={"User-Agent": "Mozilla/5.0 (compatible; energy-brief-bot/2.0)"},
+            )
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                xml_bytes = resp.read()
+            root = ET.fromstring(xml_bytes)
+        except Exception as exc:
+            print(f"[RSS varoitus] Syöte '{category}' epäonnistui: {exc}")
+            continue
+
+        # RSS 2.0 (<item>) tai Atom (<entry>)
+        entries = root.findall(".//item")
+        is_atom = False
+        if not entries:
+            entries = root.findall(".//{http://www.w3.org/2005/Atom}entry")
+            is_atom = True
+
+        added_from_feed = 0
+        for entry in entries:
+            if added_from_feed >= MAX_ITEMS_PER_FEED:
+                break
+
+            if is_atom:
+                ns = "{http://www.w3.org/2005/Atom}"
+                title = (entry.findtext(f"{ns}title") or "").strip()
+                link_el = entry.find(f"{ns}link")
+                link = link_el.attrib.get("href", "").strip() if link_el is not None else ""
+                pub_raw = entry.findtext(f"{ns}published") or entry.findtext(f"{ns}updated")
+                summary = clean_html(entry.findtext(f"{ns}summary") or "")
+                publisher = category
+            else:
+                title = (entry.findtext("title") or "").strip()
+                link = (entry.findtext("link") or "").strip()
+                pub_raw = entry.findtext("pubDate")
+                summary = clean_html(entry.findtext("description") or "")
+                source_el = entry.find("source")
+                publisher = (source_el.text.strip() if source_el is not None and source_el.text else category)
+
+            if not title or not link:
+                continue
+
+            pub_dt = parse_date(pub_raw)
+            if pub_dt and pub_dt < cutoff_utc:
+                continue
+
+            # Poistetaan duplikaatit otsikon alun perusteella
+            dedup_key = re.sub(r"\W+", "", title.lower())[:55]
+            if dedup_key in seen_keys:
+                continue
+            seen_keys.add(dedup_key)
+
+            date_str = pub_dt.astimezone(tz_fi).strftime("%d.%m.%Y") if pub_dt else now_fi.strftime("%d.%m.%Y")
+
+            # Google News -otsikoissa on usein " - Lähde" lopussa; siivotaan se
+            clean_title = re.sub(r"\s+-\s+[^-]+$", "", title).strip() if "news.google.com" in feed_url else title
+
+            items.append(
+                {
+                    "category": category,
+                    "publisher": publisher,
+                    "date": date_str,
+                    "sort_dt": pub_dt or now_fi.astimezone(timezone.utc),
+                    "title": clean_title,
+                    "link": link,
+                    "summary": summary,
+                }
+            )
+            added_from_feed += 1
+
+    # Järjestetään uusimmat ensin ja rajataan kokonaismäärä
+    items.sort(key=lambda x: x["sort_dt"], reverse=True)
+    items = items[:MAX_TOTAL_ITEMS]
+
+    print(f"RSS-haku valmis: {len(items)} tuoretta uutista viimeiseltä {lookback_hours} tunnilta.")
+
+    if not items:
+        return f"RSS-syötteistä ei löytynyt yhtään uutista viimeiseltä {lookback_hours} tunnilta."
+
+    lines = [f"Haetut tuoreet uutiset (viimeiset {lookback_hours} h, yhteensä {len(items)} kpl):"]
+    for i, it in enumerate(items, 1):
+        entry_line = f"{i}. [{it['date']} | {it['publisher']}] {it['title']}\n   URL: {it['link']}"
+        if it["summary"] and it["summary"].lower() != it["title"].lower():
+            entry_line += f"\n   Tiivistelmä: {it['summary']}"
+        lines.append(entry_line)
+
+    return "\n".join(lines)
+
 
 def fetch_fi_spot_summary(now_fi: datetime) -> str:
     """Hakee kuluvan päivän FI spot-varttihinnat (Nord Pool) Pörssisähkö.net v2 API:sta."""
     url = "https://api.porssisahko.net/v2/latest-prices.json"
-    req = urllib.request.Request(url, headers={"User-Agent": "energy-brief-bot/1.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "energy-brief-bot/2.0"})
 
     try:
         with urllib.request.urlopen(req, timeout=15) as resp:
@@ -96,7 +284,6 @@ def style_callouts(html_body: str) -> str:
 
 def build_html_page(briefing_md: str, date_fi: str) -> str:
     """Rakentaa vihreäteemaisen HTML-uutiskirjeen sekä verkkosivua että sähköpostia varten."""
-    # Poistetaan Markdownin H1-otsikko, koska se näytetään HTML-yläpalkissa
     body_md = re.sub(r"^#\s+.*?\n+", "", briefing_md.strip(), count=1)
     body_html = markdown.markdown(body_md, extensions=["tables", "fenced_code"])
     body_html = style_callouts(body_html)
@@ -286,31 +473,31 @@ def main() -> None:
     date_iso = now_fi.strftime("%Y-%m-%d")
 
     spot_summary = fetch_fi_spot_summary(now_fi)
+    rss_news = fetch_rss_news(now_fi)
 
     client = anthropic.Anthropic(api_key=api_key)
 
+    # Yksi kevyt API-kutsu ilman web_search-työkalua
     response = client.messages.create(
         model="claude-sonnet-4-6",
-        max_tokens=5000,
+        max_tokens=4000,
         system=system_prompt,
-        tools=[
-            {
-                "type": "web_search_20250305",
-                "name": "web_search",
-                "max_uses": 8,
-            }
-        ],
         messages=[
             {
                 "role": "user",
                 "content": (
                     f"Tänään on {date_fi}. Laadi tämän päivän energia-aamubriiffi "
-                    "järjestelmäohjeen mukaisesti käyttäen verkkohakua tuoreimpien "
-                    "viimeisen 24–48 tunnin uutisten etsimiseen.\n\n"
-                    "Hyödynnä osiossa 2 seuraavaa suoraan rajapinnasta haettua "
-                    "vahvistettua markkinadataa (mainitse lähteeksi Pörssisähkö.net / "
-                    "Nord Pool ja käytä annettua URL:ia):\n\n"
-                    f"{spot_summary}"
+                    "järjestelmäohjeen mukaisesti.\n\n"
+                    "TÄRKEÄÄ: Käytä tietolähteinä AINOASTAAN alla olevaa suoraan "
+                    "rajapinnoista ja RSS-syötteistä haettua tuoretta aineistoa. "
+                    "Älä keksi uutisia tai linkkejä tämän aineiston ulkopuolelta. "
+                    "Jos jossain kategoriassa ei ole alla olevassa aineistossa "
+                    "merkittäviä Pohjoismaihin vaikuttavia uutisia, noudata "
+                    "hiljaisen päivän sääntöä (*Ei merkittäviä uutisia tänään.*).\n\n"
+                    "=== 1. VAHVISTETTU SPOT-MARKKINADATA ===\n"
+                    f"{spot_summary}\n\n"
+                    "=== 2. TUOREET UUTISET JA TIEDOTTEET (RSS) ===\n"
+                    f"{rss_news}"
                 ),
             }
         ],
@@ -354,7 +541,12 @@ def main() -> None:
         plain_text=briefing,
     )
 
-    print(f"Briiffi valmis: briefings/{date_iso}.md & docs/index.html (stop_reason={response.stop_reason})")
+    usage = response.usage
+    print(
+        f"Briiffi valmis: briefings/{date_iso}.md & docs/index.html "
+        f"(stop_reason={response.stop_reason}, input_tokens={usage.input_tokens}, "
+        f"output_tokens={usage.output_tokens})"
+    )
 
 
 if __name__ == "__main__":
