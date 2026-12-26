@@ -76,13 +76,13 @@ def main() -> None:
 
     response = client.messages.create(
         model="claude-sonnet-4-6",
-        max_tokens=3000,
+        max_tokens=3500,
         system=system_prompt,
         tools=[
             {
                 "type": "web_search_20250305",
                 "name": "web_search",
-                "max_uses": 10,
+                "max_uses": 8,
             }
         ],
         messages=[
