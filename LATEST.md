@@ -1,127 +1,53 @@
-# Energia-aamubriiffi – 26.12.2026
+![Päivämäärä](https://img.shields.io/badge/Briiffi-26.12.2026-2ea44f?style=for-the-badge) ![Markkina](https://img.shields.io/badge/Fokus-Nordics_%26_FI-1f6feb?style=for-the-badge) ![Sektori](https://img.shields.io/badge/Tuta_%2B_Ener-Energiamurros-2ea44f?style=for-the-badge)
+
+# ⚡ Energia-aamubriiffi – 26.12.2026
+
+> [!TIP]
+> **Päivän ydin yhdellä silmäyksellä**
+>
+> Joulupäivän hiljaisessa markkinassa FI-spot jäi hyvin matalalle (16,39 €/MWh), eikä negatiivisia tunteja nähty lainkaan. Fingrid julkaisi kantaverkkopalvelumaksut vuodelle 2027 ja päivitti sähkön tuotanto- ja kulutuskehitysnäkymänsä Q3/2026-katsauksessa – molemmat ohjaavat välittömästi suomalaisten toimijoiden kustannus- ja investointilaskelmia.
 
 ---
 
-## 1. Päivän ydin yhdellä silmäyksellä
+## 📊 Sähkömarkkinat & järjestelmätilanne
 
-Jouluviikon merkittävin kokonaisuus on NIB:n kaksoislainoitus Suomeen: Fingrid saa 100 M€ kantaverkon vahvistamiseen ja Helen 150 M€ kaukolämmön sähköistämiseen. Nämä kaksi rahoituspäätöstä heijastavat Suomen energiajärjestelmän kaksoishaastetta – siirtoverkon pullonkaulat kasvavat kysynnän kiihtyessä, ja polttoainepohjainen lämmitys korvataan järjestelmäjoustoa tuovilla sähkökattiloilla ja lämpöpumpuilla. Joulupäivän markkinatilanne on hiljainen; tuoretta spot- tai reservidataa 26.12. ei ollut haettavissa tätä briiffiä varten.
+| Mittari (FI Spot, 26.12.2026) | Tukkuhinta (ALV 0 %) | Kuluttajahinta (sis. ALV 25,5 %) |
+| :--- | :---: | :---: |
+| **Keskihinta** | 16,39 €/MWh | 2,06 snt/kWh |
+| **Halvin vartti (23:45)** | 4,90 €/MWh | 0,61 snt/kWh |
+| **Kallein vartti (15:45)** | 22,00 €/MWh | 2,76 snt/kWh |
+| **Negatiivisia vartteja** | 0 kpl | – |
 
----
-
-## 2. Sähkömarkkinat & järjestelmätilanne
-
-- **Joulukuun spot-taso (FI):**
-
-Joulukuun 2026 pörssisähkön kuukausikeskihinta Suomessa on tähän mennessä noin **9,54 snt/kWh** (sis. alv).
-
-Taso on maltillinen verrattuna marras- ja tammikuun piikkeihin, mutta selvästi korkeampi kuin alkusyksyn lokakuun ~4,8 snt/kWh.
-
-Suomen ja muiden Pohjoismaiden hintaero on joulukuussa merkittävä: pohjoismainen systeemihinta on hinnoiteltu ~143 €/MWh, mutta Suomen futuuri on noin 51 euroa halvempi – syinä tuulivoima sekä OL3:n paluu tuotantoon.
-
-- **Joulukuun alun dynamiikka:**
-
-Joulukuun ensimmäisinä päivinä tuulivoimalat tuottivat runsaasti sähköä Suomessa ja Pohjois-Ruotsissa, mikä lisäsi edullisen sähkön tarjontaa juuri silloin, kun Olkiluoto 3 oli vielä poissa käytöstä.
-
-Pohjois-Ruotsissa siirtoyhteyksien kapasiteetti rajoitti edullisen pohjoisen sähkön virtausta etelään, mikä piti Suomen ja Pohjois-Ruotsin hinnan selvästi Keski-Ruotsia alempana.
-
-- **Tasepalvelun volyymimaksu muuttuu:**
-
-Tasevastaavilta perittävä tuotannon ja kulutuksen volyymimaksu on joulukuussa 2026 **0,20 €/MWh** ja nousee vuoden 2027 alusta **0,64 €/MWh**:iin.
-
-Sähköjärjestelmän nopea kehitys, reservikapasiteetin hinnan vaihtelut sekä reservien hankintatarve vaikuttavat tasepalvelun kustannuksiin.
-
-- **FCR-markkinoiden rakenneuudistus 2027:**
-
-Fingrid on päättänyt olla hankkimatta taajuuden vakautusreservejä (FCR) vuosimarkkinoilta vuodelle 2027 – kotimainen FCR-hankinta suoritetaan ensi vuonna yksinomaan tuntimarkkinoilta.
-
-- **Tuoretta spot-dataa 26.12.2026** ei ollut haettavissa; yllä olevat luvut ovat lähipäivien vahvistetuista lähteistä.
+- Hintaprofiili on tyypillinen pyhäpäivän rakenne: matala perustaso, kapea hintaväli (vain ~17 €/MWh peak-off-peak-ero) ja yöllinen minimi yhdistyvät alhaiseen teollisuuskuormaan ja runsaaseen tuotantoon. Reservimarkkinoiden tai rajasiirtoyhteyksien poikkeamista ei ole todettu tänään tarjolla olevassa aineistossa. ([porssisahko.net, 26.12.2026](https://porssisahko.net/api))
 
 ---
 
-## 3. Energiainvestoinnit & teknologia
+## 🔋 Energiainvestoinnit & teknologia
 
-- **NIB → Fingrid, 100 M€ kantaverkkorahoitus:**
+- **Imatran datakeskus – rakentaminen alkaa syksyllä 2026:** 45 000 m²:n datakeskushanke Imatralle etenee rakennusvaiheeseen. Varavoima tuotetaan kaasulla, mikä kuvastaa, että suurten kuormien sähkönsyötön varmistus nojaa edelleen fossiiliseen joustoon uusiutuvan kapasiteetin kypsymistä odoteltaessa. Datakeskusten kasvava kysyntä muodostaa pitkässä juoksussa merkittävän joustopotentiaalin demand response -markkinoille. ([Etelä-Saimaa, 25.12.2026](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kaUE2SXFUaFJfMUpKZ2g4dG9XOVZSTXRtRXVkWnMzYmoxVUlybHFxNkpzN2NqdFVXcnVCWi15RlBrN2xhdVlEQ3NGTUF2WVNuTHJUS1hn))
 
-NIB ja Fingrid allekirjoittivat 12-vuotisen, 100 M€:n lainasopimuksen Suomen kantaverkon laajentamiseksi.
-
-Laina on osa Fingridin laajempaa ohjelmaa kantaverkon vahvistamiseksi.
-
-(NIB, 17.12.2026)
-
-- **NIB → Helen, 150 M€ kaukolämmön sähköistämiseen:**
-
-Helen ja NIB solmivat 150 M€:n lainasopimuksen, jolla rahoitetaan lämmöntuotannon sähköistämistä sekä kaukolämpö- ja sähkönjakeluverkkojen laajentamista Helsingissä.
-
-Merkittävä osa rahoituksesta kohdistuu uusiin sähkökattilalaitoksiin, suuren mittakaavan lämpöpumppuihin sekä lämpöenergian varastointiratkaisuihin, kuten lämpöakkuihin ja maanalaisiin kausivarastoihin.
-
-Investointien odotetaan vähentävän Helenin kasvihuonekaasupäästöjä noin 20 prosenttia.
-
-(Helen/NIB, 9.12.2026)
-
-- **Hitachi Energy → Fingrid, 100 M€ synkronikompensaattorit:**
-
-Hitachi Energy allekirjoitti 100 M€:n sopimuksen Fingridin kanssa kahden synkronikompensaattorijärjestelmän toimittamisesta Kokkolaan ja Kristiinankaupunkiin verkon vakauden vahvistamiseksi.
-
-Hanke on osa Fingridin siirtoverkon kehitysohjelmaa 2026–2035, jonka kokonaisinvestointi on noin 5,2 miljardia euroa.
-
-(Bytes Europe, 8.12.2026)
-
-- **Eurajoen aurinkopuistoon 30 MW BESS:**
-
-Eurajoen aurinkopuiston yhteyteen rakentuu 30 MW:n akkuvarasto, jonka myötä puistosta tulee hybridipuisto.
-
-(Sähkömaailma, joulukuu 2026)
+- **Heikinnevan tuulivoimahanke – YVA ehdotusvaiheeseen:** Kankaanpään seudulla sijaitseva Heikinnevan hanke on edennyt ympäristövaikutusten arviointimenettelyn ehdotusvaiheeseen. Prosessivaihe kertoo, että hanke on vielä useita vuosia FID:stä, mutta kuvaa Länsi-Suomen tuulivoimapipelinessa edelleen etenevää kehitysaaltoa. ([Kankaanpään Seutu, 25.12.2026](https://news.google.com/rss/articles/CBMib0FVX3lxTE9DY2xqUzJVRVNOcUlTR2g3TmlJQVRYS2lEZTRBQXpGaXdLYUpqUzJOUUhsckF5YXNvcjQ5ZWpncWhOWGlyUUprRXNaUW1IeDZHbWJPM3ZJbENQZG5YSERGelFnZ1k1UG1Wc0sxaVMzSQ))
 
 ---
 
-## 4. Lainsäädäntö & regulaatio
+## ⚖️ Lainsäädäntö & regulaatio
 
-- **Tasepalvelun volyymimaksun muutos 1.1.2027:**
+- **Fingrid – kantaverkkopalvelumaksut 2027:** Fingrid on julkaissut vuoden 2027 kantaverkkopalvelumaksut. Siirtomaksutaso vaikuttaa suoraan kaikkien suurkuluttajien, akkuvarastojen ja VPP-aggregaattoreiden kannattavuuslaskelmiin. Tarkat maksutasot ja muutoksen suunta vahvistetusta tiedotteesta. ([Fingrid, 26.12.2026](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPc3pRa05XS0JBMV9IdURUSVdJSm1Qdnhhc3RqZS1LLUxLQUFHVGstUHAzNFJ2TExOZ19fNUpKZHhibWV3ekl6S09ibjVMVGE2OFN4clpkVlYzcllUTVBpTDRLU25pdEpzRTd4ZzlxQmdxVXY1Mm95aDVHX1d1cnR6ellBNzlvSUppcmRtbHhDWnBBNE1aVTNUT3djS0Q0R0NXemtReVlVQ1R4YkMtTWJpcFo3TzU2QVo4eEdHaEgyek1NTzlPaHdHdjNwUkxsa2lLMkhqRGhYeW84QQ))
 
-Tasepalvelun tuotannon ja kulutuksen volyymimaksua muutetaan joulukuulle 2026 ja 1.1.2027 alkaen; muutokset perustuvat voimajärjestelmän reservikustannusten ja tasesähkökaupan ennusteisiin.
+- **Fingrid – sähkön tuotannon ja kulutuksen kehitysnäkymät Q3/2026:** Kantaverkkoyhtiön kvartaalikatsaus päivittää kapasiteetti- ja kysyntäennusteet. Nämä näkymät ovat keskeinen syöte investointipäätöksiin tuotannossa, varastoinnissa ja verkossa. ([Fingrid, 26.12.2026](https://news.google.com/rss/articles/CBMihAJBVV95cUxPSERMM1pyVGVGdVI1STE1Yi1CbWdZcXljVGJUT09jaHRPNmNScGw1el9TV1BLVFpxMUFubUpjN2szd0NFbXJrY05TYXpUcGd1bDF4b1FmVkNNdElGNDk3cTFzR21vei1BZnFOQUJFQXlxSzc3dHV6RnJwVnVRU0hjbmZVNEZheGtKTnRpOHMycDUtWWtPM1ZGeHp6V0RCM2lzZWU3ZVZTaXZvM0ZyMGQ5LXFCRXJFbkpqY2RnMEg2SlRwaWViQ25Ld3dvU3Zja1NsRjZuR0tUbWJsX1RZU0ZKU0YtQWpZNF9TTnNJZFptYUlLdGNaSUxDRjFoVnU3WkJDb25iYQ))
 
-Kolminkertaistuminen 0,20 → 0,64 €/MWh signaloi reservikustannuspaineiden kasvua ensi vuodelle. (Fingrid, 27.10.2026)
-
-- **FCR vuosimarkkinat lakkautetaan 2027:**
-
-Fingrid on päättänyt olla hankkimatta FCR-reservejä vuosimarkkinoilta vuodelle 2027 – kotimainen hankinta siirtyy kokonaan tuntimarkkinoille.
-
-Muutos lisää tuntimarkkinahankinnan ennustettavuutta, mikä helpottaa reservitoimittajien käytönsuunnittelua.
-
-(Fingrid, syyskuu 2026)
-
-- **SMR-lainsäädäntö etenee:**
-
-Pienydinvoimaloiden hyödyntämistä pyritään edistämään TEM:n lainsäädännön ja STUKin säännöstön uudistamisilla, jotka ovat jo loppusuoralla.
-
-(Markkulehtinen.fi, joulukuu 2026)
+- **Harjulinjan jatko (Kauppila–Koria):** Fingrid edistää Harjulinjan kantaverkkoyhteyttä Kauppilan ja Korian välillä. Siirtokapasiteetin lisääminen Etelä-Suomessa on kriittistä kasvavan kuorman (datakeskukset, teollisuus) ja lisääntyvän uusiutuvan tuotannon integroimiseksi verkkoon. ([Fingrid, 26.12.2026](https://news.google.com/rss/articles/CBMilAFBVV95cUxOSExVOG00cUJxVjBaTi14TlBEbDhOMnVwVXhLdDZEWjFrOW83QnpIeUFYdzlLOVNuelBfZ3ZPWHNsRGtRTkZIUDM4UzRaVGZwazZqSlBqdlFjLWIxYjN0TjVfcjJPOWMxWTVYeGVyY09DQ0czeW1oams5U1g3RE1tX1NmUGVsTTFpNjIxb1d3dVh4UVNO))
 
 ---
 
-## 5. Yritysten liikkeet & markkinaoptimointi
+## 🤝 Yritysten liikkeet & markkinaoptimointi
 
-- **Reservimarkkinoiden tuottojen lasku – yritykset sopeutuvat:**
-
-Tarjonta reservimarkkinoilla kasvaa nopeasti; elokuussa 2026 Fingrid kertoi, että sähkövarastojen verkkoliittymissopimuksia oli tehty jo yli 4 GW:n edestä.
-
-Reservitulot per MW painuvat alas, mikä pakottaa BESS-toimijat siirtymään pelkkää FCR-N-optimointia laajempaan arvoketjuun. (Business Tampere, 22.12.2026)
-
-- **Datakeskusten liittymäsopimukset lähes 5 GW:**
-
-Kulutusta lisäävät erityisesti datakeskukset – elokuun puoliväliin mennessä tehtyjen datakeskushankkeiden liittymäsopimusten kokonaislaajuus on hanketoimijoiden ilmoittamien tietojen perusteella yhteensä lähes 5 gigawattia.
-
-(Business Tampere, 22.12.2026)
-
-- **Vuosi 2026 BESS-transaktioissa:**
-
-Suomessa tehtiin useita merkittäviä BESS-kauppoja: mm. 100 MW Kotkan hanke Enlight Renewable Energylle (Usva Energia) ja 125 MW Kristiinankaupungin hanke niin ikään Enlightille (Nordi).
-
-(Renewables Digital, lokakuu 2026)
+*Ei merkittäviä uutisia tänään.*
 
 ---
 
-## 6. Tuta + Ener -näkökulma (Ura & osaaminen)
-
-- **Kaukolämmön sähköistämisen liiketoimintalogiikka:** Helenin 150 M€ NIB-laina on oppikirjaesimerkki siitä, miten sähkökattiloista ja lämpöpumpuista tulee *järjestelmäjoustoaktiva* eikä pelkkä päästöleikkuri.
-
-Polttoon perustuvan lämmityksen
+> [!NOTE]
+> **Tuta + Energia -näkökulma (Ura & osaaminen)**
+>
+> - **Kantaverkkomaksujen hinnoittelulogiikka:** Fingridin vuoden 2027 maksujen julkaisu muistuttaa, että verkkomaksurakenne on yksi vähiten näkyvistä mutta eniten kannattavuuteen vaikuttavista muuttujista akkuvarastojen, demand response -aggregaattoreiden ja teollisuuden joustoliiketoiminnan laskelmissa. Kyky mallintaa, miten siirtomaksun muutos siirtää optimaalisinta latauspistettä tai muuttaa aFRR-tarjouksen marginaalia, on konkreettinen kaupallistekniikan taito.
+> - **Datakeskukset jouston lähteenä:** Imatran hankkeen kaasupohjainen varavoima on toistaiseksi markkinalogiikan valinta – keskeytymätön syöttö on priorisoitu yli jouston. Strategisesti kiinnostava kysymys on, milloin datakeskusten kuormanjousto (esim. kylmälaitteiden lämpömassan hyödyntäminen) alkaa näkyä mFRR- tai kapasiteettimarkkinoilla, ja kuka aggregoi sen.
