@@ -116,7 +116,8 @@ def main() -> None:
     (out_dir / f"{date_iso}.md").write_text(briefing + "\n", encoding="utf-8")
     Path("LATEST.md").write_text(briefing + "\n", encoding="utf-8")
 
-    print(f"Briiffi tallennettu onnistuneesti: briefings/{date_iso}.md")
+    print(f"Briiffi tallennettu: briefings/{date_iso}.md (stop_reason={response.stop_reason})")
+
 
 
 if __name__ == "__main__":
