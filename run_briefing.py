@@ -166,7 +166,7 @@ def fetch_rss_news(now_fi: datetime) -> str:
                 continue
             seen_keys.add(dedup_key)
 
-            date_str = pub_dt.astimezone(tz_fi).strftime("%d.%m.%Y") if pub_dt else now_fi.strftime("%d.%m.%Y")
+            date_str = pub_dt.astimezone(tz_fi).strftime("%d.%m.%Y") if pub_dt else "Päiväys tarkistettava"
 
             # Google News -otsikoissa on usein " - Lähde" lopussa; siivotaan se
             clean_title = re.sub(r"\s+-\s+[^-]+$", "", title).strip() if "news.google.com" in feed_url else title
