@@ -33,10 +33,10 @@ def google_news_rss(query: str, lang: str = "fi") -> str:
 def get_rss_feeds() -> list[tuple[str, str]]:
     """Lista kaikista seurattavista RSS-syötteistä."""
     return [
-        (
+                (
             "Viranomaiset & kantaverkko (FI)",
             google_news_rss(
-                "site:fingrid.fi/ajankohtaista/tiedotteet OR site:energiavirasto.fi OR site:tem.fi OR site:gasgrid.fi OR site:fingrid.fi/ajankohtaista when:3d",
+                "(site:fingrid.fi/ajankohtaista OR site:energiavirasto.fi OR site:tem.fi OR site:gasgrid.fi) -rss when:3d",
                 lang="fi",
             ),
         ),
