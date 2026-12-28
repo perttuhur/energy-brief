@@ -5,7 +5,7 @@
 > [!TIP]
 > **Päivän ydin yhdellä silmäyksellä**
 >
-> Suomen vuorokausihinta on matala: keskiarvo on 19,02 €/MWh, eikä yksikään vartti painu negatiiviseksi. Kapea absoluuttinen hintaero rajaa päivän arbitraasituottoa. Investointipuolella huomio kohdistuu datakeskuksiin ja siihen, mitkä alueet ja hankkeet etenevät toteutukseen.
+> Suomen spot-hinta pysyy tänään matalana: keskihinta on 19,02 €/MWh, eikä negatiivisia vartteja ole. Kapea hintaero rajaa päivän arbitraasituottoja. Investointipuolella datakeskukset nostavat esiin sijaintikilpailun ja hankkeiden toteutumisriskin.
 
 ---
 
@@ -18,15 +18,16 @@
 | **Kallein vartti (15:45)** | 37,19 €/MWh | 4,67 snt/kWh |
 | **Negatiivisia vartteja** | 0 kpl | – |
 
-- **Hintaprofiili:** Halvin vartti ajoittuu alkuyöhön ja kallein iltapäivään. Ääripäiden ero on 34,65 €/MWh, joten kulutuksen siirrosta saatava euromääräinen hyöty jää pieneksi, vaikka suhteellinen ero on suuri. ([pörssisähkö.net, 28.12.2026](https://porssisahko.net/api))
-- **Talven hintariski:** Helenin mukaan sää ratkaisee talven hinnat. Yksittäisen halvan päivän perusteella suojaustasoa ei kannata keventää. ([Maaseudun Tulevaisuus, 26.12.2026](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSFFXaGdrdmFPZklvb05XaGdEdWJNRXZyUktzMHRhZmNmR1lDMlh0SmNzQ2lfckRtMHE0WGFnRklKS0E0T2JSdWs4Qk9xRFN6QVI5MDNvVFA0RHUtZ1BwWmR6N3JtaE4wZmI0Q0tGMTVQMVZfdVc4b2hBT2c3NlBQSHFFbVp3YXc?oc=5))
+- **Hintaprofiili:** Halvimman ja kalleimman vartin ero on 34,65 €/MWh. Kuluttajahinnat eivät sisällä myyjän marginaalia, siirtoa eivätkä sähköveroa. ([porssisahko.net, 28.12.2026](https://porssisahko.net/api))
+- **Talven näkymä:** Helen pitää säätä talven hintojen ratkaisevana tekijänä ja on antanut hintaennusteen. Suojaamattomassa hankinnassa sääriski säilyy tämän päivän matalasta tasosta huolimatta. ([Maaseudun Tulevaisuus, 26.12.2026](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSFFXaGdrdmFPZklvb05XaGdEdWJNRXZyUktzMHRhZmNmR1lDMlh0SmNzQ2lfckRtMHE0WGFnRklKS0E0T2JSdWs4Qk9xRFN6QVI5MDNvVFA0RHUtZ1BwWmR6N3JtaE4wZmI0Q0tGMTVQMVZfdVc4b2hBT2c3NlBQSHFFbVp3YXc?oc=5))
+- **Ennustetyökalut:** Uusi energiasääennuste kuvaa sään vaikutusta tuotantoon ja kulutukseen, mikä voi auttaa kuluttajaa ajoittamaan käyttöä ja pienentämään sähkölaskua. ([Maaseudun Tulevaisuus, 27.12.2026](https://news.google.com/rss/articles/CBMihwFBVV95cUxQTXVyZDU2X0JacEo4NlRhR2tPZThnZTJvNmxGUC1tYVlsREItdzZ0MmUtbTFZbm9qUkd6RWFJbnRYdVc1RnZ6cmI2dWZLX1pybnFQU1R3Vkh2NUhnUmFONVNyM0RjUFhUa2lneWhpSEpmdmZwcFZROEtwY2xENmJKZXU2amxWX2s?oc=5))
 
 ---
 
 ## 🔋 Energiainvestoinnit & teknologia
-- **Itä-Suomi ja datakeskuskilpailu:** Itä-Suomi on vaarassa jäädä sivuun datakeskusbuumista. Sijoittumiskilpailu voi keskittää uutta kulutusta, mikä vaikuttaa alueellisiin verkkoinvestointeihin ja tuotantohankkeiden asiakaspohjaan. ([Talouselämä, 27.12.2026](https://news.google.com/rss/articles/CBMifkFVX3lxTFAzT1lTdlFVWlAtQzJ4RU4zUVFBTjZEQlFVdW10MktlUFpoNGMyMXpLai1vTzZ3YTZ0SzBZSldwXzhMeVFFV2g1eWllS1AxYXF0SnNrZ2pFWWRJaU5RLVJ5MnIzX0RBdkRtR0Z3RzdYMC1nM2tyRjhyeVdBa2Z5dw?oc=5))
-- **Kankaanpään datakeskushanke:** Toteutuessaan datakeskus toisi noin 50 pysyvää työpaikkaa. Sähkömarkkinan kannalta ratkaisevat liityntäteho, aikataulu ja investointipäätös. ([Satakunnan Kansa, 27.12.2026](https://news.google.com/rss/articles/CBMicEFVX3lxTE41QVFOMEdoejVUZlJ0MU4zeFJQR21HQ0d5RjAxRy1CNzMwdkFmYmkzVWdMXzRRaXhlbkp2VHNWXzUwR0JXYkVJSkUzaHp0amNGYzlVZGRwS005NnppSjZuSzEwNDhFZDltNEM4bHdneVk?oc=5))
-- **Voikkaan hanke herättää kysymyksiä:** Paikallislehti selvittää, mihin Voikkaan datakeskus hyytyi. Tapaus muistuttaa, että verkkosuunnittelussa ja PPA-myynnissä ilmoitettu hanke ei vielä tarkoita varmaa kuormaa. ([Kouvolan Sanomat, 27.12.2026](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xOFRZNnVTZ2trcjFuRmNFT0Fja3VhRlFuYmZER1JDcDIwRWRFWEw5LWFmY0NXOGozQ0E4S1RaMzJ3WHBBV29nWDRya2pBU3F1eUJWaTJBRWdsLXdoaFZCZA?oc=5))
+- **Kankaanpään datakeskushanke:** Toteutuessaan datakeskus toisi noin 50 pysyvää työpaikkaa. Sähköjärjestelmälle ratkaisevia ovat hankkeen teho, liityntäaikataulu ja kuorman jousto. ([Satakunnan Kansa, 27.12.2026](https://news.google.com/rss/articles/CBMicEFVX3lxTE41QVFOMEdoejVUZlJ0MU4zeFJQR21HQ0d5RjAxRy1CNzMwdkFmYmkzVWdMXzRRaXhlbkp2VHNWXzUwR0JXYkVJSkUzaHp0amNGYzlVZGRwS005NnppSjZuSzEwNDhFZDltNEM4bHdneVk?oc=5))
+- **Itä-Suomen asema:** Alue uhkaa jäädä sivuun datakeskusbuumista. Investointien keskittyminen muualle ohjaisi myös uuden kulutuksen ja verkkovahvistustarpeen alueellista jakautumista. ([Talouselämä, 27.12.2026](https://news.google.com/rss/articles/CBMifkFVX3lxTFAzT1lTdlFVWlAtQzJ4RU4zUVFBTjZEQlFVdW10MktlUFpoNGMyMXpLai1vTzZ3YTZ0SzBZSldwXzhMeVFFV2g1eWllS1AxYXF0SnNrZ2pFWWRJaU5RLVJ5MnIzX0RBdkRtR0Z3RzdYMC1nM2tyRjhyeVdBa2Z5dw?oc=5))
+- **Voikkaan datakeskus:** Paikallislehti kysyy, mihin hanke hyytyi. Tämä muistuttaa, ettei julkistettu hanke vielä takaa investointia tai uutta sähkönkysyntää. ([Kouvolan Sanomat, 27.12.2026](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xOFRZNnVTZ2trcjFuRmNFT0Fja3VhRlFuYmZER1JDcDIwRWRFWEw5LWFmY0NXOGozQ0E4S1RaMzJ3WHBBV29nWDRya2pBU3F1eUJWaTJBRWdsLXdoaFZCZA?oc=5))
 
 ## ⚖️ Lainsäädäntö & regulaatio
 *Ei merkittäviä uutisia tänään.*
@@ -39,5 +40,5 @@
 > [!NOTE]
 > **Kaupallis-tekninen & strateginen näkökulma**
 >
-> - **BESS-tuottojen hajautus:** Jos akun hyötysuhde on oletuksena 85 %, päivän ääripäiden välinen teoreettinen bruttokate on noin 34 €/MWh ennen maksuja ja akun kulumista. Usean tunnin sykli tuottaa tätä vähemmän. Kannattavuus edellyttää optimointia, joka kohdentaa kapasiteettia päivänsisäisen, reservi- ja vuorokausimarkkinan välillä.
-> - **Datakeskuskuorman todennäköisyys:** Verkkoyhtiön, tuottajan ja PPA-myyjän kannattaa painottaa hankesalkkua toteutumisen todennäköisyydellä: rahoitus, liityntäsopimus, luvitus ja loppuasiakas. Vaiheistetut sopimukset ja ehdolliset investoinnit pienentävät hukkakapasiteetin riskiä. Joustava liityntä ja kuormanohjaus voivat lisäksi erottaa vahvat hankkeet kilpailijoista.
+> - **BESS-kannattavuus:** Jos akun hyötysuhde on 88 %, päivän äärivarttien laskennallinen bruttokate on noin 34 €/MWh purettua energiaa ennen muita kuluja. Pidempi lataus- ja purkujakso todennäköisesti kaventaa katetta. Tällaisena päivänä optimoijan kannattaa arvioida day-ahead-, päivänsisäisen ja reservimarkkinan tuotot yhdessä.
+> - **Datakeskusten hankekehitys:** Kehittäjän, verkkoyhtiön ja energiayhtiön kannattaa pisteyttää hankkeet toteutumisvalmiuden mukaan: liityntäkapasiteetti, luvitus, rahoitus ja asiakas. Joustava kuorma ja pitkä PPA voivat vahvistaa hankkeen kaupallista pohjaa.
