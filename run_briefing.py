@@ -481,7 +481,7 @@ def main() -> None:
     # Yksi kevyt API-kutsu ilman web_search-työkalua
     response = client.messages.create(
         model="claude-sonnet-5-6",
-        max_tokens=4000,
+        max_tokens=6000,
         system=system_prompt,
         messages=[
             {
