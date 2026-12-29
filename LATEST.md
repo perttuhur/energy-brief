@@ -1,36 +1,34 @@
-![Päivämäärä](https://img.shields.io/badge/Briiffi-28.12.2026-2ea44f?style=for-the-badge) ![Markkina](https://img.shields.io/badge/Fokus-Nordics_%26_FI-1f6feb?style=for-the-badge) ![Sektori](https://img.shields.io/badge/Energy-Market_brief-2ea44f?style=for-the-badge)
+![Päivämäärä](https://img.shields.io/badge/Briiffi-29.12.2026-2ea44f?style=for-the-badge) ![Markkina](https://img.shields.io/badge/Fokus-Nordics_%26_FI-1f6feb?style=for-the-badge) ![Sektori](https://img.shields.io/badge/Energy-Market_brief-2ea44f?style=for-the-badge)
 
-# ⚡ Energia-aamubriiffi – 28.12.2026
+# ⚡ Energia-aamubriiffi – 29.12.2026
 
 > [!TIP]
 > **Päivän ydin yhdellä silmäyksellä**
 >
-> Suomen spot-hinta pysyy tänään matalana: keskihinta on 19,02 €/MWh, eikä negatiivisia vartteja ole. Kapea hintaero rajaa päivän arbitraasituottoja. Investointipuolella datakeskukset nostavat esiin sijaintikilpailun ja hankkeiden toteutumisriskin.
+> Euroopan komissio ehdottaa uusiutuvan vedyn sääntöihin kevennyksiä, muun muassa tuntikohtaisen sähkönhankinnan vastaavuusvaatimuksen lykkäämistä vuoteen 2035. Toteutuessaan muutos antaisi pohjoismaisille vetyhankkeille enemmän liikkumavaraa sähkönhankintaan ja PPA-rakenteisiin. Suomessa datakeskushankkeet etenevät, mutta herättävät myös paikallista keskustelua.
 
 ---
 
 ## 📊 Sähkömarkkinat & järjestelmätilanne
 
-| Mittari (FI Spot, 28.12.2026) | Tukkuhinta (ALV 0 %) | Kuluttajahinta (sis. ALV 25,5 %) |
+| Mittari (FI Spot, 29.12.2026) | Tukkuhinta (ALV 0 %) | Kuluttajahinta (sis. ALV 25,5 %) |
 | :--- | :---: | :---: |
-| **Keskihinta** | 19,02 €/MWh | 2,39 snt/kWh |
-| **Halvin vartti (00:45)** | 2,54 €/MWh | 0,32 snt/kWh |
-| **Kallein vartti (15:45)** | 37,19 €/MWh | 4,67 snt/kWh |
+| **Keskihinta** | 37,13 €/MWh | 4,66 snt/kWh |
+| **Halvin vartti (01:00)** | 10,93 €/MWh | 1,37 snt/kWh |
+| **Kallein vartti (16:45)** | 65,96 €/MWh | 8,28 snt/kWh |
 | **Negatiivisia vartteja** | 0 kpl | – |
 
-- **Hintaprofiili:** Halvimman ja kalleimman vartin ero on 34,65 €/MWh. Kuluttajahinnat eivät sisällä myyjän marginaalia, siirtoa eivätkä sähköveroa. ([porssisahko.net, 28.12.2026](https://porssisahko.net/api))
-- **Talven näkymä:** Helen pitää säätä talven hintojen ratkaisevana tekijänä ja on antanut hintaennusteen. Suojaamattomassa hankinnassa sääriski säilyy tämän päivän matalasta tasosta huolimatta. ([Maaseudun Tulevaisuus, 26.12.2026](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSFFXaGdrdmFPZklvb05XaGdEdWJNRXZyUktzMHRhZmNmR1lDMlh0SmNzQ2lfckRtMHE0WGFnRklKS0E0T2JSdWs4Qk9xRFN6QVI5MDNvVFA0RHUtZ1BwWmR6N3JtaE4wZmI0Q0tGMTVQMVZfdVc4b2hBT2c3NlBQSHFFbVp3YXc?oc=5))
-- **Ennustetyökalut:** Uusi energiasääennuste kuvaa sään vaikutusta tuotantoon ja kulutukseen, mikä voi auttaa kuluttajaa ajoittamaan käyttöä ja pienentämään sähkölaskua. ([Maaseudun Tulevaisuus, 27.12.2026](https://news.google.com/rss/articles/CBMihwFBVV95cUxQTXVyZDU2X0JacEo4NlRhR2tPZThnZTJvNmxGUC1tYVlsREItdzZ0MmUtbTFZbm9qUkd6RWFJbnRYdVc1RnZ6cmI2dWZLX1pybnFQU1R3Vkh2NUhnUmFONVNyM0RjUFhUa2lneWhpSEpmdmZwcFZROEtwY2xENmJKZXU2amxWX2s?oc=5))
+- Kalleimman ja halvimman vartin ero on 55,03 €/MWh. Profiili suosii kulutuksen siirtoa yöhön ja välttämistä iltapäivän huipussa. BESS-toimijalle ero kuvaa vain bruttomarginaalin ylärajaa yhtä varttiparia kohden ennen häviöitä ja muita kuluja. ([Pörssisähkö.net, 29.12.2026](https://porssisahko.net/api))
 
 ---
 
 ## 🔋 Energiainvestoinnit & teknologia
-- **Kankaanpään datakeskushanke:** Toteutuessaan datakeskus toisi noin 50 pysyvää työpaikkaa. Sähköjärjestelmälle ratkaisevia ovat hankkeen teho, liityntäaikataulu ja kuorman jousto. ([Satakunnan Kansa, 27.12.2026](https://news.google.com/rss/articles/CBMicEFVX3lxTE41QVFOMEdoejVUZlJ0MU4zeFJQR21HQ0d5RjAxRy1CNzMwdkFmYmkzVWdMXzRRaXhlbkp2VHNWXzUwR0JXYkVJSkUzaHp0amNGYzlVZGRwS005NnppSjZuSzEwNDhFZDltNEM4bHdneVk?oc=5))
-- **Itä-Suomen asema:** Alue uhkaa jäädä sivuun datakeskusbuumista. Investointien keskittyminen muualle ohjaisi myös uuden kulutuksen ja verkkovahvistustarpeen alueellista jakautumista. ([Talouselämä, 27.12.2026](https://news.google.com/rss/articles/CBMifkFVX3lxTFAzT1lTdlFVWlAtQzJ4RU4zUVFBTjZEQlFVdW10MktlUFpoNGMyMXpLai1vTzZ3YTZ0SzBZSldwXzhMeVFFV2g1eWllS1AxYXF0SnNrZ2pFWWRJaU5RLVJ5MnIzX0RBdkRtR0Z3RzdYMC1nM2tyRjhyeVdBa2Z5dw?oc=5))
-- **Voikkaan datakeskus:** Paikallislehti kysyy, mihin hanke hyytyi. Tämä muistuttaa, ettei julkistettu hanke vielä takaa investointia tai uutta sähkönkysyntää. ([Kouvolan Sanomat, 27.12.2026](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xOFRZNnVTZ2trcjFuRmNFT0Fja3VhRlFuYmZER1JDcDIwRWRFWEw5LWFmY0NXOGozQ0E4S1RaMzJ3WHBBV29nWDRya2pBU3F1eUJWaTJBRWdsLXdoaFZCZA?oc=5))
+- **42 MW:n datakeskus rakenteille:** Skanska sai hankkeesta 32 M€:n urakan. Tämän kokoluokan kuorma vaikuttaa verkkoliityntöihin ja sähkönhankintaan sekä voi avata mahdollisuuksia kulutusjoustolle. ([Tekniikka&Talous, 28.12.2026](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMUdzZWoxZzFzVE4xTDItam5tVlNvQnQ2YnM5NVlLc0lNLXhRdUhTWVRKaVNVRE1FRVE0Q0xNUENvaW5tRGZ0c1g5Y3VWUG92aWQxcXhzOXFCTzJGM2xONmFVUVM0M3dkUFJQcFJMNnpyaHVVWUJPNVhFY0U4WGdseHBmdw?oc=5))
+- **Tuulivoima odottaa rakentamista:** Neljä tuulivoima-aluetta on vielä toteuttamatta, ja kokonaisuus vaatii myös uusia sähkölinjoja. Siirtoyhteydet vaikuttavat suoraan hankkeiden aikatauluun ja kustannuksiin. ([Merikarvia-lehti, 28.12.2026](https://news.google.com/rss/articles/CBMibkFVX3lxTE5oVHIxajR1Y3BXQUw2YWVsUnI4RzgtXzhKRDRpbUVPM3VuVC1HTDk1a3NUd0N6TVhyNkNtc1RQUUptVkZuS2FLdDN4YU5sekFCRWJpTXI3SVlSdUdlajRmWlNfWGRxdjBQMzM0WEFB?oc=5))
+- **Datakeskusten sijoittuminen puhuttaa:** Kankaanpään hanke toisi noin 50 pysyvää työpaikkaa, kun taas Leppävirralla datakeskus uhkaisi hiihtoputken nykyistä käyttöä. Paikallinen hyväksyttävyys on hankekehittäjälle aikatauluriski. ([Kankaanpään Seutu, 28.12.2026](https://news.google.com/rss/articles/CBMib0FVX3lxTE8ycXlyODluLTFJWnl3S1JHZ1BzZEhSaTFrWkJXaDBDdEY3aXV2UjVieWhRc09FaHVjS3dvUnF4blRuQk1RZzYta2ZndzlUVWF6UmtpQ0dYZXVSUE92by1OTkRGRzZHR05Ua2FqVkwwVQ?oc=5)) ([Yle, 28.12.2026](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5QbWRJc3FvaVZoeTJIYThzUUV1LUlNaEhiLXlnUFFiZkpCcGZ6cGZVUFZRSU80Rk1XejZkU1pOcG55QQ?oc=5))
 
 ## ⚖️ Lainsäädäntö & regulaatio
-*Ei merkittäviä uutisia tänään.*
+- **Uusiutuvan vedyn kriteerit kevenemässä:** Komissio ehdottaa sääntöihin helpotuksia ja tuntivastaavuuden lykkäämistä vuoteen 2035. Väljempi aikavastaavuus voisi nostaa elektrolyyserien käyttöastetta ja alentaa sähkönhankinnan kustannuksia. Kyse on vasta ehdotuksesta, joten investointilaskelmissa kannattaa säilyttää molemmat skenaariot. ([oEnergetice.cz, 29.12.2026](https://news.google.com/rss/articles/CBMioAFBVV95cUxQSE5TUFBIZVdGNnRnVlhROERhdC1hb1Utd3NBRlBVd2xRWHNMeExYX0JacmsyT3c1VXE1LTdYQUltcnUyeW8waHdFZWx0V1pKdlk1TDBlR0RzOW03MkNPcG1Ia2xHdzF0U3BxYVlnWVlucUFlcEotYU1zMFk3Q2FTdlVVYi1OanZ2a2RERTJrRzg3OGJvbVBBajN4MkJKOWZy?oc=5)) ([Technology Org, 28.12.2026](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWUR1dEdpUGFmLXpWeVpad0Y3NzUtUFZTMWpSVVE5bS1jVlVkZ0xIY3l3R2szRWpGVUQxajVZRXpOWHdlMHcxcENCTFMtSHNKUXVXTGtHUmU1VDJyeEVreFd4WjhhOVhwbFRMNU84WWZkX0ZXbE0zanBsYlpndy01cTZUeDIxcWFjTzhZR3lraHgtdFZrWTdnd1BETWNXUmdGWkNrSVVHQ3RMZUlj?oc=5))
 
 ## 🤝 Yritysten liikkeet & markkinaoptimointi
 *Ei merkittäviä uutisia tänään.*
@@ -40,5 +38,4 @@
 > [!NOTE]
 > **Kaupallis-tekninen & strateginen näkökulma**
 >
-> - **BESS-kannattavuus:** Jos akun hyötysuhde on 88 %, päivän äärivarttien laskennallinen bruttokate on noin 34 €/MWh purettua energiaa ennen muita kuluja. Pidempi lataus- ja purkujakso todennäköisesti kaventaa katetta. Tällaisena päivänä optimoijan kannattaa arvioida day-ahead-, päivänsisäisen ja reservimarkkinan tuotot yhdessä.
-> - **Datakeskusten hankekehitys:** Kehittäjän, verkkoyhtiön ja energiayhtiön kannattaa pisteyttää hankkeet toteutumisvalmiuden mukaan: liityntäkapasiteetti, luvitus, rahoitus ja asiakas. Joustava kuorma ja pitkä PPA voivat vahvistaa hankkeen kaupallista pohjaa.
+> - **Datakeskus energiajärjestelmän osana:** Kilpailuetu syntyy, kun kehittäjä yhdistää liityntäkapasiteetin, PPA-salkun, kuormanohjauksen ja paikallisen hyväksynnän samaan hankesuunnitelmaan. Energiayhtiöille tämä avaa tilaa hankinnan, joustopalveluiden ja hukkalämmön yhteistar
