@@ -22,7 +22,7 @@ Skripti ajetaan automaattisesti joka aamu klo 07:00 (EET) GitHub Actionsissa. Se
 * **Datan haku (ilmainen):**
   * **Spot-hinnat:** [Pörssisähkö.net v2 API](https://porssisahko.net/api) (Nord Pool FI 15 min -hinnat).
   * **Uutiset & tiedotteet:** Pythonin XML-jäsentimellä kuratoidut RSS-syötteet (Fingrid, Energiavirasto, TEM, Gasgrid, Energy-Storage.News sekä kohdennetut Google News RSS -haut).
-* **Synteesi:** Yksi yksittäinen kutsu Anthropic API:iin (`claude-sonnet-4-6`) ilman kalliita verkkohakusilmukoita. RSS-esikäsittely ja tiukat suojakaiteet (lähdepakko, hiljaisen päivän sääntö, aikarajaus) pitävät kustannuksen muutamassa sentissä per ajo.
+* **Synteesi:** Yksi yksittäinen kutsu Anthropic API:iin (`claude-sonnet-5-6`) ilman kalliita verkkohakusilmukoita. RSS-esikäsittely ja tiukat suojakaiteet (lähdepakko, hiljaisen päivän sääntö, aikarajaus) pitävät kustannuksen muutamassa sentissä per ajo.
 * **Jakelu:** Python generoi kerralla Markdown-arkiston (`briefings/` & `LATEST.md`), responsiivisen HTML-verkkosivun (`docs/index.html`) ja lähettää saman katsauksen suoraan sähköpostiin Gmail SMTP:n kautta.
 
 ## Repositorion rakenne
